@@ -7,9 +7,9 @@
 
 Payment infrastructure for marketplaces.
 
-A marketplace payment usually has more than two parties: the customer who pays, the platform that runs the marketplace, and the sellers or service providers who are owed a share. KRKPay gives the platform one API for that whole flow: card payments, saved cards, holds, and split payouts to every party in the transaction.
+> **The sandbox is open** to companies that ask for access. Live payments aren't available yet. The [docs](https://krkpay.xyz/docs/intro) say plainly what is built and what is still a plan.
 
-> **The sandbox is open.** Live payments aren't available yet. The [docs](https://krkpay.xyz/docs/intro) say plainly what is built and what is still a plan.
+A marketplace payment usually has more than two parties: the customer who pays, the platform that runs the marketplace, and the sellers or service providers who are owed a share. KRKPay is being built to give the platform one API for that whole flow.
 
 ### What works in the sandbox today
 
